@@ -207,3 +207,13 @@ Agent 之间通过 `SendMessageTool` 和 Mailbox 机制进行通信。
 ## License
 
 本项目的分析内容仅供学习参考。Claude Code 的源代码版权归 [Anthropic](https://www.anthropic.com/) 所有。
+
+---
+
+## AI 辅助与免责声明
+
+本仓库在资料检索、信息分析和图表绘制中使用了 AI 辅助，由人工编辑校正并深度梳理。它主要服务于我个人的技术研究与实践，内容仅供参考。
+
+文中的数据和状态可能存在延迟，请以原始出处为准，谨慎判断后再使用。
+
+如有内容涉及侵权，请在 [Issues](https://github.com/hyeebeen/awesome-Claude-code-code/issues) 留言，我会尽快核实并删除。
